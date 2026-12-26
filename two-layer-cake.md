@@ -25,14 +25,11 @@ parchment. Soak the cake strips, then secure them around the outside
 of the pans. Have the pans lined and wrapped and the oven fully heated
 before you start the eggs, so the batter can go straight in.
 
-Beat the eggs, sugar and vanilla on medium-high until the mixture
-falls in thick ribbons. This takes about 2 minutes with a whisk, or 5
-with a paddle.  Go by the ribbons, not the clock. Eggs and sugar: use
-the whisk attachment on medium-high. King Arthur says about 2 minutes,
-but with 5 eggs I'd expect 3-5. Stop when the mixture is pale and
-thick, and a ribbon falling from the whisk sits on the surface for a
-couple of seconds before sinking. Room-temperature eggs matter here,
-because cold ones whip up more slowly.
+Using the whisk attachment, beat the eggs, sugar and vanilla on
+medium-high until pale and thick, about 3-5 minutes. Go by the
+ribbons, not the clock: a ribbon falling from the whisk should sit on
+the surface for a couple of seconds before sinking. Room-temperature
+eggs matter here, because cold ones whip up more slowly.
 
 Mix in the combined dry ingredients on low, just until blended.  Stay
 on the lowest speed and stop as soon as the flour disappears. A strong
@@ -40,11 +37,11 @@ mixer can overwork the batter quickly, which makes the cake tougher
 and knocks out air.
 
 Bring the milk to a simmer, then take it off the heat and stir in the
-butter and oil until melted. Hot milk: keep it on low and pour in a
-slow, steady stream down the side of the bowl, not onto the
-whisk. Stop and scrape the bottom of the bowl once, since flour hides
-there, then mix for a few more seconds. The batter will be thin, which
-is normal. Stream it in on low and mix until just smooth.
+butter and oil until melted. With the mixer on low, pour in the hot
+milk mixture in a slow, steady stream down the side of the bowl, not
+onto the whisk. Stop and scrape the bottom of the bowl once, since
+flour hides there, then mix for a few more seconds, until just
+smooth. The batter will be thin, which is normal.
 
 Weigh the batter into the pans, about 725 g each, and bake right away.
 
@@ -78,8 +75,9 @@ bubbles, which helps you get smooth sides.
 
 Trim both layers flat.
 
-Pipe a dam ½" wide and slightly over ¼" tall, then spread the
-preserves inside it.
+Set one layer on the cake stand. Pipe a dam of frosting around its top
+edge, ½" wide and slightly over ¼" tall, then spread the preserves
+inside it. The dam keeps the preserves from leaking out the sides.
 
 Set the second layer on top, bottom side up. Chill 20–30 minutes,
 because jam lets layers slide.
