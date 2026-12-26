@@ -46,7 +46,8 @@ onto the whisk. Stop and scrape the bottom of the bowl once, since
 flour hides there, then mix for a few more seconds, until just
 smooth. The batter will be thin, which is normal.
 
-Weigh the batter into the pans, about 725 g each, and bake right away.
+Divide the batter evenly between the pans by weight, about 725–760 g
+each, and bake right away.
 
 Start checking at 35 minutes and expect roughly 40–48. It's done when
 a toothpick comes out clean and the center reads 205°F.
