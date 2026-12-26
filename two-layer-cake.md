@@ -25,6 +25,9 @@ parchment. Soak the cake strips, then secure them around the outside
 of the pans. Have the pans lined and wrapped and the oven fully heated
 before you start the eggs, so the batter can go straight in.
 
+Whisk the flour, salt and baking powder together in a separate bowl
+and set aside.
+
 Using the whisk attachment, beat the eggs, sugar and vanilla on
 medium-high until pale and thick, about 3-5 minutes. Go by the
 ribbons, not the clock: a ribbon falling from the whisk should sit on
