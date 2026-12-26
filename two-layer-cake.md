@@ -19,9 +19,10 @@ cake.  I'm tired of making cakes that I need to apologize for.
 
 ## Cake Batter
 
-Heat the oven to 325°F with a rack in the center. Grease the pans,
-line them with parchment, and grease the parchment. Soak the strips.
-Have the pans lined, the strips soaked and the oven fully heated
+Heat the oven to 325°F with a rack in the center. Grease two 9-inch
+round cake pans, line the bottoms with parchment, and grease the
+parchment. Soak the cake strips, then secure them around the outside
+of the pans. Have the pans lined and wrapped and the oven fully heated
 before you start the eggs, so the batter can go straight in.
 
 Beat the eggs, sugar and vanilla on medium-high until the mixture
@@ -45,8 +46,7 @@ whisk. Stop and scrape the bottom of the bowl once, since flour hides
 there, then mix for a few more seconds. The batter will be thin, which
 is normal. Stream it in on low and mix until just smooth.
 
-Weigh the batter into the pans, about 725 g each. Wrap the strips and
-bake right away.
+Weigh the batter into the pans, about 725 g each, and bake right away.
 
 Start checking at 35 minutes and expect roughly 40–48. It's done when
 a toothpick comes out clean and the center reads 205°F.
@@ -68,9 +68,11 @@ Use ½–⅔ cup of thick seedless raspberry preserves.
 | Milk or cream | 3-5 Tbsp |
 
 In the mixer, switch to the paddle. Beat the butter on medium for
-about 3 minutes, then add the sugar on low. Finish with 1-2 minutes on
-the lowest speed to push out air bubbles, which helps you get smooth
-sides.
+about 3 minutes, then add the sugar on low. Add the vanilla, salt, and
+3 Tbsp of the milk or cream, and mix until smooth. If it's too stiff
+to spread, mix in more milk or cream, 1 tsp at a time, up to 5 Tbsp
+total. Finish with 1-2 minutes on the lowest speed to push out air
+bubbles, which helps you get smooth sides.
 
 ## Assembly
 
@@ -125,12 +127,12 @@ the final coat goes on much more easily over a straight cylinder.
 
 ## Final Coat
 
-If that frosting has stiffened while you waited, stir it by hand until
-it's smooth again.
+Use the clean frosting from the main bowl, not the small crumb-coat
+bowl. If it has stiffened while you waited, stir it by hand until it's
+smooth again.
 
-Apply the final coat, using a bench scraper on the sides and an offset
-spatula on the top edge.  Then apply the final coat from the clean
-bowl.
+Apply one final coat, using a bench scraper on the sides and an offset
+spatula on the top edge.
 
 ## Serving
 
